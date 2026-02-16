@@ -1,0 +1,7 @@
+{
+    "jira_base_url": "https://<your-jira-instance>.atlassian.net",
+    "jira_email": "",
+    "jira_api_token": "apikey",
+    "groq_api_key": "apikey",
+    "max_tickets": 10
+}
